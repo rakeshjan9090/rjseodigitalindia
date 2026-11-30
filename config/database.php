@@ -1,7 +1,7 @@
 <?php
 
 $host = "localhost";
-$dbname = "seo_database";
+$dbname = "seo_dashboard";
 $username = "root";
 $password = "";
 
